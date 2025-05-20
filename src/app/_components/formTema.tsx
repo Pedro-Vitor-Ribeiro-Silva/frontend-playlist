@@ -22,7 +22,7 @@ export default function FormTema({ setResposta }: Props) {
     console.log(jsonData)
     
     try {
-      const response = await fetch('http://127.0.0.1:5000/playlist',{
+      const response = await fetch('https://back-end-gerador-de-playlist.vercel.app/playlist',{
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
